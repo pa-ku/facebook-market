@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <circle cx="128" cy="128" r="128" fill="#1877F2"/>
+  <!-- Toldo -->
+  <path d="M68 82 H188 L197 98 H59 Z" fill="#ffffff"/>
+  <circle cx="73.8" cy="98" r="13.8" fill="#ffffff"/>
+  <circle cx="100.9" cy="98" r="13.8" fill="#ffffff"/>
+  <circle cx="128" cy="98" r="13.8" fill="#ffffff"/>
+  <circle cx="155.1" cy="98" r="13.8" fill="#ffffff"/>
+  <circle cx="182.2" cy="98" r="13.8" fill="#ffffff"/>
+  <!-- Cuerpo de la tienda -->
+  <rect x="72" y="108" width="112" height="94" rx="7" fill="#ffffff"/>
+  <!-- Escaparates -->
+  <rect x="82" y="136" width="26" height="26" rx="4" fill="#1877F2"/>
+  <rect x="148" y="136" width="26" height="26" rx="4" fill="#1877F2"/>
+  <!-- Puerta -->
+  <rect x="113" y="140" width="30" height="62" rx="4" fill="#1877F2"/>
+</svg>

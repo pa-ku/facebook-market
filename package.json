@@ -1,0 +1,14 @@
+{
+  "name": "facebook-marketplace",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Solo Facebook Marketplace en una ventana de escritorio",
+  "scripts": {
+    "tauri": "tauri",
+    "dev": "tauri dev",
+    "build": "tauri build"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2"
+  }
+}
