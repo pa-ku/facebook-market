@@ -4,6 +4,12 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
+    paths-ignore:
+      - '.github/workflows/**'
+
+concurrency:
+  group: build-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
   build:
@@ -42,3 +48,4 @@ jobs:
           name: instaladores-${{ matrix.platform }}
           path: src-tauri/target/release/bundle/**
           if-no-files-found: error
+          retention-days: 3
